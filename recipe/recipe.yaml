@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-bigquery
-  version: "3.47.1"
+  version: "3.47.2"
 
 recipe:
   name: ${{ name|lower }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name|replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: b8ff7ecdb16a3897fceaa972b164ee772a303442fb413e65703ce8d378e54db2
+  sha256: 5d888b9b04bb8390b78ab4ea684033900988d5b88ae297175cfad0040f223cc1
 
 build:
   number: 0
